@@ -4,7 +4,7 @@
     "name": "Remera básica blanca",
     "price": 65000,
     "category": "Ropa",
-    "image": "https://placehold.co/400x300?text=Remera",
+    "image": "https://media.istockphoto.com/id/898398734/photo/white-t-shirt.jpg?s=1024x1024&w=is&k=20&c=wyUWOwUoLS_-3QOupBrOzmmtipcIUzx20o5qD0KTMaw=",
     "description": "Remera de algodón, corte clásico, talles S a XL."
   },
   {
@@ -12,7 +12,7 @@
     "name": "Jean slim azul",
     "price": 180000,
     "category": "Ropa",
-    "image": "https://placehold.co/400x300?text=Jean",
+    "image": "https://media.istockphoto.com/id/1448780237/photo/blue-classic-jeans-isolated-on-white-background-fashion-denim-pants-wear-mock-up-and-copy.jpg?s=1024x1024&w=is&k=20&c=-uMM8y_bnuz3ljJMIBcdMGA_PF8EZclr_L1SwhLZrM0=",
     "description": "Jean de elastano con calce slim."
   },
   {
@@ -20,7 +20,7 @@
     "name": "Zapatillas urbanas",
     "price": 320000,
     "category": "Calzado",
-    "image": "https://placehold.co/400x300?text=Zapatillas",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=928&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "description": "Suela de goma antideslizante, ideales para el día a día."
   },
   {
@@ -28,7 +28,7 @@
     "name": "Mochila de viaje",
     "price": 145000,
     "category": "Accesorios",
-    "image": "https://placehold.co/400x300?text=Mochila",
+    "image": "https://images.unsplash.com/photo-1603920347917-d16487c88db4?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "description": "Capacidad de 30 litros, con compartimento para laptop."
   },
   {
@@ -36,7 +36,7 @@
     "name": "Gorra deportiva",
     "price": 40000,
     "category": "Accesorios",
-    "image": "https://placehold.co/400x300?text=Gorra",
+    "image": "https://plus.unsplash.com/premium_photo-1680859126205-1c593bb4f9e8?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "description": "Ajustable, con visera curva."
   },
   {
@@ -44,7 +44,7 @@
     "name": "Buzo con capucha",
     "price": 150000,
     "category": "Ropa",
-    "image": "https://placehold.co/400x300?text=Buzo",
+    "image": "https://media.istockphoto.com/id/157423566/photo/black-hooded-blank-sweatshirt-front-isolated-on-white-w-clipping-path.jpg?s=1024x1024&w=is&k=20&c=6Mbgzd5nOtIZZV85K6LlDuss4fbZJU480QfXxTvN7bQ=",
     "description": "Friza por dentro, algodón con poliéster."
   }
 ]
