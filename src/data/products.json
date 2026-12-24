@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Remera básica blanca",
+    "price": 65000,
+    "category": "Ropa",
+    "image": "https://placehold.co/400x300?text=Remera",
+    "description": "Remera de algodón, corte clásico, talles S a XL."
+  },
+  {
+    "id": 2,
+    "name": "Jean slim azul",
+    "price": 180000,
+    "category": "Ropa",
+    "image": "https://placehold.co/400x300?text=Jean",
+    "description": "Jean de elastano con calce slim."
+  },
+  {
+    "id": 3,
+    "name": "Zapatillas urbanas",
+    "price": 320000,
+    "category": "Calzado",
+    "image": "https://placehold.co/400x300?text=Zapatillas",
+    "description": "Suela de goma antideslizante, ideales para el día a día."
+  },
+  {
+    "id": 4,
+    "name": "Mochila de viaje",
+    "price": 145000,
+    "category": "Accesorios",
+    "image": "https://placehold.co/400x300?text=Mochila",
+    "description": "Capacidad de 30 litros, con compartimento para laptop."
+  },
+  {
+    "id": 5,
+    "name": "Gorra deportiva",
+    "price": 40000,
+    "category": "Accesorios",
+    "image": "https://placehold.co/400x300?text=Gorra",
+    "description": "Ajustable, con visera curva."
+  },
+  {
+    "id": 6,
+    "name": "Buzo con capucha",
+    "price": 150000,
+    "category": "Ropa",
+    "image": "https://placehold.co/400x300?text=Buzo",
+    "description": "Friza por dentro, algodón con poliéster."
+  }
+]

@@ -25,3 +25,4 @@ defineEmits(['add'])
       </div>
     </div>
   </article>
+</template>
